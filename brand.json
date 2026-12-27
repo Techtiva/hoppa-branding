@@ -1,0 +1,29 @@
+{
+  "name": "Exempel",
+  "nameAccent": "kommun",
+  "tagline": "Fjärrsupport",
+  "appName": "Exempelhjälpen",
+  "organization": "Exempelkommun",
+  "colors": {
+    "primary": "#1B7F4B",
+    "primaryDark": "#0F5132",
+    "secondary": "#2E7D6B",
+    "secondaryLight": "#A3D9B8",
+    "warning": "#B08900",
+    "warningLight": "#FFE8A3",
+    "divider": "#CFE0D6"
+  },
+  "orgLogo": "org-logo.svg",
+  "favicon": "favicon.ico",
+  "defaultLanguage": "sv",
+  "agent": {
+    "serviceName": "ExempelkommunAgent",
+    "dirName": "Exempelkommun",
+    "startMenuFolder": "Exempelkommun",
+    "agentExe": "exempelkommun-agent.exe",
+    "appExe": "exempelhjalpen.exe",
+    "language": "sv",
+    "icon": "logo.svg",
+    "upgradeCode": "D3B46E42-1018-452C-A9FC-6572015E0FE3"
+  }
+}

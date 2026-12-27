@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96" width="80" height="96">
+  <title>Exempelkommun</title>
+  <path d="M4 4h72v46c0 22-15 34-36 42C19 84 4 72 4 50Z" fill="#fff" stroke="#0F5132" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M9 9h62v41c0 3-.3 5.800-.9 8.500H9.900C9.300 55.800 9 53 9 50Z" fill="#1B7F4B"/>
+  <path d="M40 14 28 30h6L24 43h12v9h8v-9h12L46 30h6Z" fill="#fff"/>
+  <path d="M14 67q6.500-6 13 0t13 0 13 0 13 0M23 77q5.700-5 11.300 0t11.300 0 11.300 0" fill="none" stroke="#1B7F4B" stroke-width="4" stroke-linecap="round"/>
+</svg>
